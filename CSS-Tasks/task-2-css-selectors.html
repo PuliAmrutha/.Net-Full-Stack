@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration</title>
+    <style>
+        h1{
+            text-decoration: underline wavy chartreuse;
+        }
+        *{
+            padding: 2px;
+        }
+        p{
+            color: aqua;
+        }
+        #coursedes{
+            text-decoration: underline wavy rgb(168, 22, 110);
+        }
+        .courselist{
+            font-style: italic;
+        }
+        h1,p{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        /* Descendant Selector */
+        body p {
+            background-color: lightyellow;
+        }
+        body>h2{
+            text-shadow: 5px 5px 5px red;
+        }
+        h3 + p::after{
+            content: "🐈‍⬛";
+        }
+        h3 ~ p::before{
+            content: "🤖☠️";
+        }
+        input[type="text"]{
+            color: red;
+        }  
+        a:hover{
+            color: aqua;
+        }
+        input:focus{
+            border: 2px solid blue;
+        }
+        li:first-child{
+            color: aquamarine;
+        }
+        li:last-child{
+            color: bisque;
+        }
+        li:nth-child(2){
+            color: blue;
+        }
+        h1::first-letter{
+            color: greenyellow;
+        }
+        #para::first-line{
+            color: black;
+        }
+        #para::after{
+            content: "📞";
+        }
+        #para::before{
+            content: "📩";
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Course Heading -->
+    <h1 align="center">Welcome to Online Course Registration</h1>
+    <h2>Our Courses</h2>
+
+    <!-- Course Description -->
+    <h2 id="coursedes">Course Descriptions</h2>
+
+    <h3>1. Python Programming</h3>
+    <p id="para">Learn Python basics, variables, loops, 
+    functions and OOP concepts. python is a high level programming and interpreted language it is easy to understand</p>
+
+    <h3>2. Web Development</h3>
+    <p>Learn HTML, CSS and JavaScript to 
+        create  websites.</p>
+
+    <h3>3. Java Programming</h3>
+    <p>Learn Java fundamentals and object-oriented
+         programming.</p>
+
+    <h3>4. SQL & Database</h3>
+    <p>Learn SQL queries and database management.</p>
+
+    <h3>5. Full Stack Development</h3>
+    <p>Learn frontend and backend development.</p>
+
+    <!-- Course List -->
+    <h2 class="courselist">Courses List</h2>
+    <ol>
+        <li>Python Programming</li>
+        <li>Web Development</li>
+        <li>Java Programming</li>
+        <li>SQL & Database</li>
+        <li>Full Stack Development</li>
+        <li>Artificial Intelligence</li>
+    </ol>
+
+    <!-- Student Details -->
+    <h2>Student Details</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Student Name</th>
+            <th>Student ID</th>
+            <th>Qualification</th>
+            <th>College</th>
+            <th>Email</th>
+            <th>Phone</th>
+        </tr>
+        <tr>
+            <td>Puli Amrutha</td>
+            <td>STU101</td>
+            <td>B.Tech IT</td>
+            <td>Sr Engineering College</td>
+            <td>amrutha@gmail.com</td>
+            <td>9876543210</td>
+        </tr>
+    </table>
+    <h2>Course Registration Form</h2>
+
+    <form>
+        <fieldset>
+            <legend>Student Registration</legend>
+
+            <label>Student Name:</label>
+            <input type="text" placeholder="Enter your name">
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email">
+            <br><br>
+
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="Enter phone number">
+            <br><br>
+
+            <label>Password:</label>
+            <input type="password" placeholder="Enter password">
+            <br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+            <br><br>
+
+            <label>Select Course:</label>
+            <select>
+                <option>Select Course</option>
+                <option>Python Programming</option>
+                <option>Web Development</option>
+                <option>Java Programming</option>
+                <option>SQL & Database</option>
+                <option>Full Stack Development</option>
+            </select>
+            <br><br>
+
+            <label>Skills:</label>
+            <input type="checkbox"> HTML
+            <input type="checkbox"> CSS
+            <input type="checkbox"> JavaScript
+            <input type="checkbox"> Python
+            <br><br>
+
+            <label>Address:</label>
+            <textarea rows="4" cols="30"
+            placeholder="Enter your address"></textarea>
+            <br><br>
+            <label>Upload Resume:</label>
+            <input type="file">
+            <br><br>
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+
+        </fieldset>
+    </form>
+    <h2>Links</h2>
+
+    <a href="https://www.google.com">Google</a>
+    <br><br>
+
+    <a href="https://www.w3schools.com/html/">Learn HTML</a>
+    <br><br>
+
+    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+        HTML Documentation
+    </a>
+
+</body>
+</html>
+
