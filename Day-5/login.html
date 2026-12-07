@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <fieldset>
+        <legend> Student Login Form</legend>
+        <label for="">Name: </label>
+        <input type="text" id="name" placeholder="Enter The Name" required><br><br>
+        <label for="">Password:</label>
+        <input type="password" id="password" placeholder="Enter The Password" required><br><br>
+        <Button type="submit" onclick="getforminfo(event)">Submit</Button>
+        <button type="reset">Reset</button>
+    </fieldset>
+    <script>
+        let name1 = document.getElementById("name");
+        let password = document.getElementById("password");
+        function getforminfo(e) {
+            e.preventDefault();
+
+            let storedname = localStorage.getItem("fullname");
+            let storedpassword = localStorage.getItem("Password");
+
+            console.log("Stored Name:", storedname);
+            console.log("Stored Password:", storedpassword);
+
+            if (storedname === null || storedpassword === null) {
+                alert("Please Register First!");
+                return;
+            }
+
+            if (
+                name1.value.trim() === storedname &&
+                password.value === storedpassword
+            ) {
+                alert("Login Successful!");
+                window.location.href = "home.html";
+            }
+            else {
+                alert("Invalid Details!");
+            }
+        }
+    </script>
+</body>
+
+</html>

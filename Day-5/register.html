@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Task-3 HTML Registration Form</title>
+</head>
+
+<body>
+
+    <form>
+        <fieldset>
+            <legend>Registration Form</legend>
+
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Full Name" required>
+            <br><br>
+
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Username" required>
+            <br><br>
+
+            <label for="phNo">Phone Number</label>
+            <input type="tel" id="phNo" name="phone" pattern="[6-9][0-9]{9}" placeholder="Phone Number" required>
+            <br><br>
+
+            <label for="address">Address</label>
+            <textarea name="address" id="address" rows="5" cols="20" required></textarea>
+            <br><br>
+
+            <label for="password">Enter the password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            <br><br>
+
+            <label for="Confirm">Confirm The Password</label>
+            <input type="password" id="Confirm" name="confirm" placeholder="Confirm password" required>
+            <br><br>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Email Address" required>
+            <br><br>
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            Gender:
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+            <br><br>
+
+            Select Skills:
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="skills" value="CSS">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="js" name="skills" value="JavaScript">
+            <label for="js">JavaScript</label>
+
+            <input type="checkbox" id="java" name="skills" value="Java">
+            <label for="java">Java</label>
+            <br><br>
+
+            <label for="state">Select State</label>
+            <select name="state" id="state" required>
+                <option value="">Choose state</option>
+                <option value="AP">AP</option>
+                <option value="TS">TS</option>
+                <option value="KA">KA</option>
+            </select>
+            <br><br>
+            <label for="course">Select Course</label>
+            <select name="course" id="course" required>
+                <option value="">Choose course</option>
+                <option value="java">Java</option>
+                <option value="python">Python</option>
+                <option value="js">JavaScript</option>
+            </select>
+            <br><br>
+
+            <label for="qualification">Select Qualification</label>
+            <select name="qualification" id="qualification" required>
+                <option value="">Choose Qualification</option>
+                <option value="10th">10th</option>
+                <option value="inter">Inter</option>
+                <option value="Btech">B.Tech</option>
+            </select>
+            <br><br>
+
+            <button type="submit" onclick="getforminfo(event)">Submit</button>
+            <button type="reset">Reset</button>
+
+        </fieldset>
+    </form>
+    <script>
+        let fullname = document.getElementById("fullname");
+        let username = document.getElementById("username");
+        let phoneno = document.getElementById("phNo");
+        let address = document.getElementById("address");
+        let password = document.getElementById("password");
+        let confirmpassword = document.getElementById("Confirm");
+        let email = document.getElementById("email");
+        let dob = document.getElementById("dob");
+
+        // Gender
+        // Gender
+        let gender = document.getElementsByName("gender");
+
+        // Skills
+        let skills = document.getElementsByName("skills");
+
+        // State
+        let state = document.getElementById("state");
+
+        // Course
+        let course = document.getElementById("course");
+
+        // Qualification
+        let qualification = document.getElementById("qualification");
+        function getforminfo(e) {
+            e.preventDefault()
+            console.log(fullname.value);
+            console.log(password.value);
+            console.log(username.value);
+            console.log(address.value);
+            console.log(confirmpassword.value);
+            console.log(email.value);
+            console.log(dob.value);
+            console.log(state.value);
+            console.log(course.value);
+            console.log(qualification.value);
+            localStorage.setItem("fullname", fullname.value.trim())
+            localStorage.setItem("username", username.value)
+            localStorage.setItem("address", address.value)
+            localStorage.setItem("confirmpassword", confirmpassword.value)
+            localStorage.setItem("email", email.value)
+            localStorage.setItem("dob", dob.value)
+            localStorage.setItem("Password", password.value)
+            // State
+            localStorage.setItem("state", state.value);
+
+            // Course
+            localStorage.setItem("course", course.value);
+
+            // Qualification
+            localStorage.setItem("qualification", qualification.value);
+            //gender
+            gender.forEach((input) => {
+                if (input.checked) {
+                    console.log(input.value);
+                    localStorage.setItem("Gender", input.value)
+
+                }
+            });
+            //skills
+            skills.forEach((input) => {
+                if (input.checked) {
+                    console.log(input.value);
+                    localStorage.setItem("Skills", input.value)
+                }
+
+            });
+            if (password.value!=confirmpassword.value){
+                alert("password does not match");
+                return 
+            }
+            alert("passwords matched")
+            alert("Registration successfull")
+        }
+    </script>
+</body>
+
+</html>
