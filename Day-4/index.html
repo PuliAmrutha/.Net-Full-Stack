@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Browser Names and JS Engines</title>
+</head>
+<body>
+
+    <h2>10 Browser Names and JavaScript Engines</h2>
+
+    <div id="output"></div>
+
+    <script>
+        let browsers = [
+            { name: "Google Chrome", engine: "V8" },
+            { name: "Mozilla Firefox", engine: "SpiderMonkey" },
+            { name: "Safari", engine: "JavaScriptCore" },
+            { name: "Microsoft Edge", engine: "V8" },
+            { name: "Opera", engine: "V8" },
+            { name: "Brave", engine: "V8" },
+            { name: "Vivaldi", engine: "V8" },
+            { name: "Samsung Internet", engine: "V8" },
+            { name: "Chromium", engine: "V8" },
+            { name: "Internet Explorer", engine: "Chakra" }
+        ];
+
+        let result = "";
+
+        browsers.forEach((browser, index) => {
+            result += `<p>${index + 1}. ${browser.name} - ${browser.engine}</p>`;
+        });
+
+        document.getElementById("output").innerHTML = result;
+    </script>
+
+</body>
+</html>
