@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        ol{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        li{
+            background-color: aqua;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <input type="search" id="search" placeholder="search Skills">
+    </div>
+    <hr>
+    <ol>
+        <li>Python</li>
+        <li>MongoDB</li>
+        <li>JavaScript</li>
+        <li>Angularjs</li>
+        <li>Html</li>
+        <li>Css</li>
+    </ol>
+</body>
+<script>
+    let search = document.getElementById("search");
+    let rows = document.querySelectorAll("ol li");
+    search.addEventListener("click",()=>{
+        rows.forEach9((item)=>{
+            item.style.display="block";
+        })
+    })
+    search.addEventListener("keyup", () => {
+        let textvalue = search.value;
+        rows.forEach((row) => {
+            let textcontent1 = row.textContent.includes(textvalue);
+            row.style.display = textcontent1 ? "block" : "none"
+        })
+    })
+</script>
+
+</html>

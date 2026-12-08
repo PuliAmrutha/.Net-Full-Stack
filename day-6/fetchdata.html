@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch Data by using apis</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            /* line-height: 1.5; */
+        }
+
+        div h1,
+        div h2,
+        div h3,
+        div p {
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+
+        img {
+            height: 200px;
+            width: 200px;
+        }
+
+        div {
+            display: flex;
+            flex-direction: column;
+            margin: 50px;
+            background-color:rgb(220, 235, 135);
+            width: 300px;
+            padding: 5px;
+            border-radius: 9%;
+        }
+        h1{
+            color: rgb(184, 24, 193);
+        }
+        h3{
+            color: aqua;
+        }
+        h2{
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+</body>
+<script>
+    let body = document.querySelector("body")
+    fetch("https://dummyjson.com/products").then((response) => response.json()).then((data) => {
+        data.products.map((product) => {
+            let title = document.createElement("h1");
+            let description = document.createElement('p');
+            let rating = document.createElement("h3");
+            let discountPercentage = document.createElement("h2");
+            let price = document.createElement("h2");
+            let category = document.createElement("h3")
+            let brand = document.createElement("h3");
+            let thumbnail = document.createElement("img");
+            let container = document.createElement("div");
+            title.textContent = product.title
+            description.textContent = `Description:${product.description}`
+            rating.textContent = `Ratings:${product.rating}`
+            discountPercentage.textContent = `Discount: ${product.discountPercentage}`
+            price.textContent = `Price: ${product.price}`
+            category.textContent = ` Category:${product.category}`
+            brand.textContent = `Brand:${product.brand}`
+            thumbnail.src = product.thumbnail
+            body.appendChild(container)
+            container.appendChild(title)
+            container.appendChild(description)
+            container.appendChild(rating)
+            container.appendChild(discountPercentage)
+            container.appendChild(price)
+            container.appendChild(category)
+            container.appendChild(brand)
+            container.appendChild(thumbnail)
+        })
+    }).catch((err) => console.log(err))
+</script>
+
+</html>
