@@ -3,9 +3,6 @@ abstract class Person {
     age?: number;
     email?: string;
 }
-
-
-
 class Student extends Person {
     constructor(name: string, age: number, email: string) {
         super();
@@ -25,9 +22,7 @@ class Student extends Person {
         console.log(`${this.name} done there Exam...`);
     }
 }
-
-
-class Staff extends Person{
+class Staff extends Person {
     constructor(name: string, age: number, email: string) {
         super();
         this.name = name;
@@ -39,34 +34,34 @@ class Staff extends Person{
         console.log("Email : ", this.email);
         console.log("Age : ", this.age);
     }
-    teach():void{
+    teach(): void {
         console.log(`${this.name} teaches Very well`);
     }
-    evaluate():void{
-        console.log(`${this.age} is evaluated to pass as a teacher`); 
+    evaluate(): void {
+        console.log(`${this.age} is evaluated to pass as a teacher`);
     }
 
 }
 
-let teacher1=new Staff("Amrutha",20,"puli@gmail.com");
+let teacher1 = new Staff("Amrutha", 20, "puli@gmail.com");
 teacher1.displayDetails()
 teacher1.teach()
 teacher1.evaluate()
-class principle extends Person{
-    constructor(name:string,age:number){
+class principle extends Person {
+    constructor(name: string, age: number) {
         super();
-        this.age=age
-        this.name=name
+        this.age = age
+        this.name = name
     }
-    displayDetails():void{
+    displayDetails(): void {
         console.log(` I am ${this.name} `);
         console.log(`My age:${this.age}`);
-    }   
-    manageCollege():void{
-        console.log(` my name is ${this.name} and i am managing very well of my college`);   
+    }
+    manageCollege(): void {
+        console.log(` my name is ${this.name} and i am managing very well of my college`);
     }
 }
-let principalobj=new principle("Siva",15);
+let principalobj = new principle("Siva", 15);
 principalobj.displayDetails()
 principalobj.manageCollege()
 let std1 = new Student("sai", 25, "sai@gmail.com");
