@@ -1,0 +1,38 @@
+        body {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            /* line-height: 1.5; */
+        }
+
+        div h1,
+        div h2,
+        div h3,
+        div p {
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+
+        img {
+            height: 200px;
+            width: 200px;
+        }
+
+        div {
+            display: flex;
+            flex-direction: column;
+            margin: 50px;
+            background-color:rgb(220, 235, 135);
+            width: 300px;
+            padding: 5px;
+            border-radius: 9%;
+        }
+        h1{
+            color: rgb(184, 24, 193);
+        }
+        h3{
+            color: aqua;
+        }
+        h2{
+            color: blue;
+        }
