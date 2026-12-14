@@ -1,0 +1,55 @@
+#home {
+    padding: 30px;
+    background-color: #f4f7fc;
+}
+
+#welcome {
+    padding: 30px;
+    background-color: #dceaff;
+    border-radius: 10px;
+}
+
+#welcome button {
+    padding: 10px 20px;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    margin-top: 15px;
+    border-radius: 3px;
+}
+
+#student-info {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.info-card {
+    background-color: white;
+    padding: 25px;
+    flex: 1;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#recent-students {
+    margin-top: 30px;
+    background-color: white;
+    padding: 25px;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #1976d2;
+    color: white;
+}
