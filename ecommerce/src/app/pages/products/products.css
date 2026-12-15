@@ -1,0 +1,35 @@
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1{
+  text-align: center;
+}
+.card{
+  background-color: burlywood;
+  padding: 40px;
+  border-radius: 30px;
+  width: 500px;
+  align-items: center;
+}
+/* button {
+  visibility: hidden;
+  background-color: aqua;
+}
+.btn {
+  display: block;
+  margin: 20px;
+}
+
+.btn button {
+  display: inline-block;
+  background-color: blue;
+  color: white;
+  padding: 10px 20px;
+  border: 2px solid black;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+} */

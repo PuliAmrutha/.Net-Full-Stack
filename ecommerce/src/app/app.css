@@ -1,0 +1,27 @@
+nav{
+  background-image: linear-gradient(rgb(173, 57, 127),rgb(70, 159, 179));
+  padding-right: 10px;
+}
+nav>ol{
+  height: 60px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+  list-style-type: none;
+}
+nav>ol>li{
+  border-radius: 5px;
+  background-color: azure;
+  padding: 5px;
+}
+a{
+  text-decoration: none;
+}
+nav>h1{
+  color: aqua;
+}
+h1::first-letter{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: rgb(10, 13, 208);
+}
