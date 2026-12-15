@@ -1,10 +1,10 @@
+<nav>
+  <ol>
+    <li><a routerLink="/">Register</a></li>
+    <li><a routerLink="/header">Header</a></li>
+    <li><a routerLink="/home">Home</a></li>
+    <li><a [routerLink]="['/studentcard', 102]">Student Card</a></li>
+  </ol>
+</nav>
 
-<body>
-<h1>Welcome To Student Application</h1>
-</body>
-
-<app-header></app-header>
-
-<app-home></app-home>
-
-<app-footer></app-footer>
+<router-outlet></router-outlet>
