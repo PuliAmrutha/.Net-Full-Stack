@@ -1,0 +1,21 @@
+<form action="">
+  <fieldset>
+    <legend>Login</legend>
+    <label for="">UserName: </label>
+    <label>Username: </label>
+    <input [(ngModel)]="userDetails.username" name="username" type="text" />
+    <br/><br />
+
+    <label for="">Password: </label>
+    <input type="password" /><br /><br />
+    <label for="role">Select Role: </label>
+    <select [(ngModel)]="userDetails.role"name="role" id="role">
+      <option value="">Select Role</option>
+      <option value="employee">Employee</option>
+      <option value="manager">Manager</option>
+      <option value="admin">Admin</option>
+    </select>
+    <br /><br />
+    <button type="submit" (click)="handleSubmit()">Login</button>
+  </fieldset>
+</form>

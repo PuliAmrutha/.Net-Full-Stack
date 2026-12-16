@@ -1,0 +1,37 @@
+
+form{
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+}
+legend{
+  font-size: 25px;
+}
+fieldset{
+  border-radius: 20px;
+  border: 1px solid black;
+  padding: 40px;
+  background-color: rgb(201, 164, 182);
+}
+input{
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid black;
+}
+button{
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid black;
+}
+option {
+  background-color: white;
+  color: #333;
+  padding: 10px;
+}
+select {
+  width: 220px;
+  padding: 5px;
+  border: 1px solid #e77fc2;
+  border-radius: 6px;
+  font-size: 15px;
+}
