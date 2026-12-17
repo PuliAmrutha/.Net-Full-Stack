@@ -1,0 +1,98 @@
+<h1 class="text-center text-info fw-bold fst-italic">Movie Collection</h1>
+
+<div class="container">
+  <div class="row">
+    @if (movies.length > 0) {
+      @for (movie of movies; track movie.movieId) {
+        <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+          <div
+            class="card h-100"
+            [class.now-showing]="movie.status == 'Now Showing'"
+            [class.coming-soon]="movie.status == 'Coming Soon'"
+            [class.housefull]="movie.status == 'Housefull'"
+          >
+            <div class="card-header p-0">
+              <img
+                [src]="movie.moviePoster"
+                [alt]="movie.movieName"
+                class="img-fluid"
+                style="height: 200px; width: 100%; object-fit: cover"
+              />
+            </div>
+
+            <div class="card-body">
+              <h4 class="text-primary">
+                {{ movie.movieName|lowercase}}
+              </h4>
+
+              <p appAppMovieHighlight><strong>Movie ID:</strong> {{ movie.movieId }}</p>
+
+              <p appAppMovieHighlight><strong>Language:</strong> {{ movie.language|uppercase}}</p>
+
+              <p appAppMovieHighlight><strong>Genre:</strong> {{ movie.genre|titlecase}}</p>
+
+              <p appAppMovieHighlight><strong>Release Date:</strong> {{ movie.releaseDate|date}}</p>
+
+              <p><strong>Duration:</strong> {{ movie.duration }} minutes</p>
+
+              <p><strong>Ticket Price:</strong> {{ movie.ticketPrice | currency:"EUR" }}</p>
+
+              <p><strong>Discount:</strong> {{ movie.discountPercentage |percent}}</p>
+
+              <p appTrendingMovie><strong>Rating:</strong> ⭐ {{ movie.rating|number }}</p>
+
+              <p><strong>Available Seats:</strong> {{ movie.availableSeats }}</p>
+
+              <p>
+                <strong>Status:</strong>
+
+                @switch (movie.status) {
+                  @case ('Now Showing') {
+                    <span class="badge bg-success">Now Showing</span>
+                  }
+                  @case ('Coming Soon') {
+                    <span class="badge bg-warning text-dark">Coming Soon</span>
+                  }
+                  @case ('Housefull') {
+                    <span class="badge bg-danger">Housefull</span>
+                  }
+                  @default {
+                    <span class="badge bg-secondary">Unknown</span>
+                  }
+                }
+              </p>
+
+              @switch (movie.status) {
+                @case ('Now Showing') {
+                  @if (movie.availableSeats > 0) {
+                    <button class="btn btn-success w-100">Book Your Tickets</button>
+                  } @else {
+                    <button class="btn btn-danger w-100" disabled>Sold Out</button>
+                  }
+                }
+
+                @case ('Coming Soon') {
+                  <button class="btn btn-warning w-100" disabled>Releasing Soon</button>
+
+                  <p class="text-center text-warning mt-2">Advance Booking Not Started</p>
+                }
+
+                @case ('Housefull') {
+                  <button class="btn btn-danger w-100" disabled>Tickets Unavailable</button>
+                }
+
+                @default {
+                  <button class="btn btn-secondary w-100" disabled>Status Not Available</button>
+                }
+              }
+            </div>
+          </div>
+        </div>
+      }
+    } @else {
+      <div class="col-12">
+        <h3 class="text-center text-danger mt-4">No Movies Found</h3>
+      </div>
+    }
+  </div>
+</div>
