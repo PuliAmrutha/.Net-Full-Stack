@@ -1,0 +1,55 @@
+<h1 class="text-center fw-bold text-primary">Course Details</h1>
+<div class="container mt-4">
+  <table class="table table-bordered table-hover">
+    <thead class="table-dark text-center">
+      <tr>
+        <th>ID</th>
+        <th>Course Name</th>
+        <th>Start Date</th>
+        <th>End Date</th>
+        <th>Duration</th>
+        <th>Stream</th>
+        <th>Count</th>
+        <th>Branch</th>
+        <th>Fee</th>
+        <th>Instructor</th>
+      </tr>
+    </thead>
+
+    <tbody class="text-center">
+      @for (course of allcourse; track course.id) {
+
+        @if (course.fee <= 5000) {
+          <tr class="table-success">
+            <td>{{ course.id }}</td>
+            <td>{{ course.courseName }}</td>
+            <td>{{ course.startDate }}</td>
+            <td>{{ course.endDate }}</td>
+            <td>{{ course.courseDuration }}</td>
+            <td>{{ course.stream }}</td>
+            <td>{{ course.count }}</td>
+            <td>{{ course.branch }}</td>
+            <td>₹{{ course.fee }}</td>
+            <td>{{ course.instructor }}</td>
+          </tr>
+        }
+
+        @else {
+          <tr class="table-warning">
+            <td>{{ course.id }}</td>
+            <td>{{ course.courseName }}</td>
+            <td>{{ course.startDate }}</td>
+            <td>{{ course.endDate }}</td>
+            <td>{{ course.courseDuration }}</td>
+            <td>{{ course.stream }}</td>
+            <td>{{ course.count }}</td>
+            <td>{{ course.branch }}</td>
+            <td>₹{{ course.fee }}</td>
+            <td>{{ course.instructor }}</td>
+          </tr>
+        }
+
+      }
+    </tbody>
+  </table>
+</div>

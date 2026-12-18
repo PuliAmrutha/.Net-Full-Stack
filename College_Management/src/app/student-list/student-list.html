@@ -1,0 +1,56 @@
+<h1>{{"Puli"|concat:"Hello"}}</h1>
+<h1>{{"Amrutha"|count}}</h1>
+<h1>{{phone|hideNo}}</h1>
+<h1>{{email|hideEmail}}</h1>
+
+<h1 class="text-center fw-bold fst-italic">Student-List</h1>
+<div class="container">
+  <table class="table  border-black table-hover">
+    <thead class="text-center  border-black">
+      <tr class="text-center  border-black">
+        <th class="bg-primary-subtle text-capitalize text-black">SLNO</th>
+        <th class="bg-primary-subtle text-capitalize text-black">Namee</th>
+        <th class="bg-primary-subtle text-capitalize text-black">Email</th>
+        <th class="bg-primary-subtle text-capitalize text-black">Rollno</th>
+        <th class="bg-primary-subtle text-capitalize text-black">PhoneNo</th>
+        <th class="bg-primary-subtle text-capitalize text-black">Result</th>
+        <th class="bg-primary-subtle text-capitalize text-black">Skills</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (index of allstudents; track index) {
+        <tr>
+          @switch (index.result) {
+            @case ('Pass') {
+              <td class="bg-success text-center  border-black">{{ index.id }}</td>
+              <td class="bg-success text-center  border-black">{{ index.name }}</td>
+              <td class="bg-success text-center  border-black" >{{ index.email }}</td>
+              <td class="bg-success text-center  border-black">{{ index.rollNo }}</td>
+              <td class="bg-success text-center  border-black">{{ index.phoneNo }}</td>
+              <td class="bg-success text-center  border-black">{{ index.result }}</td>
+              <td class="bg-success text-center  border-black">{{ index.skills }}</td>
+            }
+            @case ('Fail') {
+              <td class="bg-warning text-center  border-black">{{ index.id }}</td>
+              <td class="bg-warning text-center  border-black">{{ index.name }}</td>
+              <td class="bg-warning text-center  border-black">{{ index.email }}</td>
+              <td class="bg-warning text-center  border-black">{{ index.rollNo }}</td>
+              <td class="bg-warning text-center  border-black">{{ index.phoneNo }}</td>
+              <td class="bg-warning text-center  border-black">{{ index.result }}</td>
+              <td class="bg-warning text-center border-black">{{ index.skills }}</td>
+            }
+            @default {
+              <td class="bg-info text-center  border-black">{{index.id}}</td>
+              <td class="bg-info text-center  border-black">{{index.name}}</td>
+              <td class="bg-info text-center  border-black">{{index.email}}</td>
+              <td class="bg-info text-center  border-black">{{index.rollNo}}</td>
+              <td class="bg-info text-center  border-black">{{index.phoneNo}}</td>
+              <td class="bg-info text-center  border-black">{{index.result}}</td>
+              <td class="bg-info text-center border-black">{{index.skills}}</td>
+            }
+          }
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

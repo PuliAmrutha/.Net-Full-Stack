@@ -1,0 +1,38 @@
+<h1 class="text-center text-info fw-bold fst-italic">Student Records</h1>
+<div class="row">
+    @for (student of allstudents; track student.id){
+  <div class="col">
+    <div class="card">
+      <div class="card-header">
+        <img [src]="student.profilePic" alt="pic" />
+      </div>
+      <div class="card-body">
+        <h4 class="card-title text-primary">Name:{{ student.name }}</h4>
+
+        <div class="mb-2"><strong>ID:</strong> {{ student.id }}</div>
+
+        <div class="mb-2"><strong>Roll Number:</strong> {{ student.rollNo }}</div>
+
+        <div class="mb-2"><strong>Address:</strong> {{ student.address }}</div>
+
+        <div class="mb-2"><strong>Email:</strong> {{ student.email }}</div>
+
+        <div class="mb-2"><strong>Phone:</strong> {{ student.phoneNo }}</div>
+
+        <div class="mb-2"><strong>Marks:</strong> {{ student.marks }}</div>
+
+        <div class="mb-2"><strong>College:</strong> {{ student.college }}</div>
+
+        <div class="mb-2"><strong>Skills:</strong><span>{{ student.skills }}
+          </span>
+        </div>
+        <div class="mb-3">
+          <strong>Result:</strong>
+          <span class="badge">{{ student.result }}</span>
+        </div>
+        <button class="btn btn-primary">View Details</button>
+      </div>
+    </div>
+  </div>
+}
+</div>

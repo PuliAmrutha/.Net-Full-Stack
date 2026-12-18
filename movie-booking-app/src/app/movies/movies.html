@@ -22,24 +22,30 @@
 
             <div class="card-body">
               <h4 class="text-primary">
-                {{ movie.movieName|lowercase}}
+                {{ movie.movieName | lowercase }}
               </h4>
 
               <p appAppMovieHighlight><strong>Movie ID:</strong> {{ movie.movieId }}</p>
 
-              <p appAppMovieHighlight><strong>Language:</strong> {{ movie.language|uppercase}}</p>
+              <p appAppMovieHighlight>
+                <strong>Language:</strong> {{ movie.language | uppercase }}
+              </p>
 
-              <p appAppMovieHighlight><strong>Genre:</strong> {{ movie.genre|titlecase}}</p>
+              <p appAppMovieHighlight><strong>Genre:</strong> {{ movie.genre | titlecase }}</p>
 
-              <p appAppMovieHighlight><strong>Release Date:</strong> {{ movie.releaseDate|date}}</p>
+              <p appAppMovieHighlight>
+                <strong>Release Date:</strong> {{ movie.releaseDate | date }}
+              </p>
 
               <p><strong>Duration:</strong> {{ movie.duration }} minutes</p>
 
-              <p><strong>Ticket Price:</strong> {{ movie.ticketPrice | currency:"EUR" }}</p>
+              <p><strong>Ticket Price:</strong> {{ movie.ticketPrice | currency: 'EUR' }}</p>
 
-              <p><strong>Discount:</strong> {{ movie.discountPercentage |percent}}</p>
+              <p><strong>Discount:</strong> {{ movie.discountPercentage | percent }}</p>
 
-              <p appTrendingMovie><strong>Rating:</strong> ⭐ {{ movie.rating|number }}</p>
+              <p appTrendingMovie [movieRatings]="movie.rating">
+                <strong>Rating:</strong> ⭐ {{ movie.rating | number }}
+              </p>
 
               <p><strong>Available Seats:</strong> {{ movie.availableSeats }}</p>
 
