@@ -1,0 +1,10 @@
+<p>child-component works!</p>
+<h1>{{parentDetails|json}}</h1>
+<h2>{{parentDetails.firstname}}</h2>
+<h2>{{parentDetails.middlename}}</h2>
+<h2>{{parentDetails.lastname}}</h2>
+<h2>Skills: {{parentDetails.skills}}</h2>
+<input type="text" [(ngModel)]="phoneno">
+<h2>{{phoneno}}</h2>
+<h2>{{projects.python}}</h2>
+<button (click)="bookingTickets()">BookTickets</button>
