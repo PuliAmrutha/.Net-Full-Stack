@@ -1,0 +1,22 @@
+
+html,body{
+    background-image: url(https://ghantee.com/wp-content/uploads/2024/12/shiva-nandi-A3-poster-final-1.jpg);
+    background-image: url(Shiva.jpg);
+    height: 100%;
+    width: 100%;;
+    background-repeat:no-repeat;
+    /* background-size: 100vw 100vw; */
+    background-size:cover;
+    background-position: top bottom;
+
+
+}
+h1{
+    color: azure;
+}
+h2{
+    color: wheat;
+}
+h3{
+    color: aqua;
+}

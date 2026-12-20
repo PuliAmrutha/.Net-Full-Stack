@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+/* ---------------------------------- */
+/*         PSEUDO-CLASSES             */
+/* ---------------------------------- */
+
+/* :hover */
+button:hover {
+    background-color: yellow;
+}
+
+/* :active */
+button:active {
+    background-color: red;
+}
+
+/* :focus */
+input:focus {
+    border: 2px solid blue;
+}
+
+/* :visited */
+a:visited {
+    color: purple;
+}
+
+/* first-child */
+li:first-child {
+    color: green;
+}
+
+/* last-child */
+li:last-child {
+    color: orange;
+}
+
+/* nth-child */
+li:nth-child(2) {
+    font-weight: bold;
+}
+
+/* ---------------------------------- */
+/*         PSEUDO-ELEMENTS            */
+/* ---------------------------------- */
+
+/* ::before */
+h1::before {
+    content: "👉 ";
+    color: red;
+}
+
+/* ::after */
+h1::after {
+    content: " ✔";
+    color: green;
+}
+
+/* ::first-letter */
+p::first-letter {
+    font-size: 40px;
+    color: blue;
+}
+
+/* ::first-line */
+p::first-line {
+    background-color: lightgray;
+}
+
+/* ::selection (highlight text) */
+p::selection {
+    color: white;
+    background: black;
+}
+
+</style>
+</head>
+<body>
+
+<h1>Pseudo Example</h1>
+
+<p>This is a paragraph for testing pseudo elements.</p>
+
+<a href="https://google.com">Visit Google</a>
+
+<input type="text" placeholder="Focus me">
+
+<button>Hover / Click me</button>
+
+<ul>
+    <li>Item 1 — first child</li>
+    <li>Item 2 — nth-child(2)</li>
+    <li>Item 3 — last child</li>
+</ul>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+div{
+    color: beige;
+    display: block;
+    width: 200px;
+    height: 200px;
+    background-color: rgb(183, 18, 18);
+}
+p{
+    color: brown;
+    width: 300px;
+    display: inline-block;
+    background-color: chartreuse;
+}
+h1{
+    color: blue;
+    visibility: hidden;
+    background-color: darkgreen;
+}
+h2{
+    display: none;
+    color: rgb(94, 14, 185);
+    background-color: darkgray;
+}
+h3{
+    color: blue;
+    background-color: fuchsia;
+}

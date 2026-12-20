@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(30, 228, 60);
+}
+h1{
+    text-align:center;
+    color:azure;
+    text-shadow: 6px 2px black;
+}
+.Fixed-Width{
+    background-color: rgb(10, 8, 137);
+    color: brown;
+    height: 300px;
+}
+.Max-width{
+    background-color: antiquewhite;
+    color: orange;
+    max-height: 400px;
+}
+.Min-Width{
+    background-color: cornflowerblue;
+    color: darkgreen;
+    min-height: 500px;
+}

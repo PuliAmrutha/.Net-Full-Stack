@@ -1,0 +1,29 @@
+h1{
+    text-decoration: dotted;
+    text-align: center;
+    color: blue;
+    /* width: 2px; */
+    height: 2px;
+}
+.pixel{
+    background-color: aquamarine;
+    color: brown;
+    width: 20%;
+    height:20%;
+}
+.peek{
+    background-color: chartreuse;
+    /* height: 29px; */
+    width: 500px;
+    border: 3px solid pink;
+    color: aqua;
+     font-size: 20px;
+}
+.vw-peek{
+    font-size: 2em;
+    background-color:black;
+    width: 9vh;
+}
+html{
+    font-size: 20px;
+}

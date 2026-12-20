@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Noto+Sans+Arabic:wght@100..900&family=Playwrite+US+Trad+Guides&display=swap');
+body{
+    background-color: rgb(16, 147, 228);
+}
+h1{
+    font-size: larger;
+    text-align: center;
+    color: rgb(213, 26, 144);
+    font-weight: 800px;
+    text-shadow: 2px 2px whitesmoke;
+    font-family: "Playwrite US Trad Guides", cursive;
+}
+.container{
+    height: 400px;
+    background-color: chartreuse;
+    border: 4px solid beige;
+    display: grid;
+    /* grid-template-columns: 1fr 1fr 1fr; */
+    /* grid-template-rows:1fr 1fr; */
+    /* grid-template-columns: repeat(2,1fr) minmax(200px,1fr); */
+    /* grid-template-columns: repeat(2,1fr); */
+    
+    /* align-content: start; */
+    /* justify-content: flex-start; */
+    /* place-content:flex-end flex-end ; */
+    /* align-items: center; */
+    /* justify-items: center; */
+    place-items: center,center;
+    grid-template-areas: 
+    "box1 box1"
+    "box2 box3"
+    "box4 box5"
+    "box6 box6";
+}
+.container div{
+    outline: 2px solid wheat;
+    padding: 20px;
+}
+.item1{
+    background-color: palevioletred;
+    grid-area: box1;
+
+}
+.item2{
+    background-color: blue;
+    grid-area: box2;
+}
+.item3{
+    background-color: olivedrab;
+    grid-area: box3;
+}
+.item4{
+    background-color: red;
+    grid-area: box4;
+}
+.item5{
+    background-color: black;
+    grid-area: box5;
+}
+.item6{
+    background-color: rgb(0, 255, 85);
+    grid-area: box6;
+}
+

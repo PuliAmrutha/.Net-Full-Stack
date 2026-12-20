@@ -1,0 +1,51 @@
+h1{
+    text-align: center;
+    /* text-decoration: overline; */
+    text-decoration: underline;
+    color: cadetblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    animation:color-change 4s infinite 2s;
+}
+@keyframes color-change {
+    from{
+        color: rgb(227, 10, 180);
+    }
+    to{
+        color: darkblue;
+    }
+}
+.animations{
+    width: 200px;
+    height:200px;
+    background-color: darkorange;
+    animation:move 9s  infinite 3s ease-in-out;
+    position: relative;
+}
+@keyframes move {
+    0%{
+        top:0;
+        left:0;
+        background-color: blue;
+    }
+    10%{   top:0;
+        left:500px;
+        background-color: chartreuse;
+        border-radius: 100%;
+    }
+    50%{
+        top:500px;
+        left:500px;
+        background-color: cornflowerblue;
+    }
+    75%{
+        top:500px;
+        left:0;
+        background-color: rgb(51, 180, 180);
+    }
+    100%{
+        top:0;
+        left:0;
+        background-color: darkslategray;
+        border-radius: 30%;
+    }
+}

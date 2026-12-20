@@ -1,0 +1,22 @@
+div{
+    /* background: ; */
+    background-color: azure;
+    width: 200px;
+    height: 200px;
+    box-shadow: 209px 200px 20px 20px black;
+    margin-left: 90px;
+}
+body{
+    background-color: crimson;
+}
+p{
+    color: chartreuse;
+    text-align: center;
+    font-size: 300px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* text-shadow: 20px 20px 20px rgba(0, 0, 250, 0.769); */
+}
+p:hover{
+    text-shadow: 20px 20px 20px rgba(0, 0, 250, 0.769),20px 20px 20px rgb(10, 10, 9);
+
+}

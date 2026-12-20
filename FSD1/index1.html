@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Voter Eligibility</title>
+</head>
+
+<body>
+
+<h2>Voter Information</h2>
+
+<div id="output"></div>
+
+<script>
+  let name = prompt("Enter your name:");
+  let age = parseInt(prompt("Enter your age:"));
+
+  let status;
+  if (age >= 18) {
+    status = "Eligible to Vote";
+  } else {
+    status = "Not Eligible to Vote";
+  }
+
+  let result = `
+    <table border="1" cellpadding="10">
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>${name}</td>
+        <td>${age}</td>
+        <td>${status}</td>
+      </tr>
+    </table>
+  `;
+  // console.log(result);
+  
+
+  document.getElementById("output").innerHTML = result;
+</script>
+
+</body>
+</html>

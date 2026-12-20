@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+US+Trad+Guides&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@100..900&family=Playwrite+US+Trad+Guides&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    text-decoration: dotted;
+    text-align: center;
+    color:red;
+    font-family: "Playwrite US Trad Guides", cursive;
+}
+h1{
+     font-family: "Playwrite US Trad Guides", cursive;
+}
+p{
+    font-family: "Playwrite US Trad Guides", cursive;
+}

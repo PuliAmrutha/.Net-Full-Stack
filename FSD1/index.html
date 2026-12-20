@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Gallery</title>
+  <style>
+    .thumbnail {
+      width: 100px;
+      height: 100px;
+      object-fit: cover; /* keeps aspect ratio neatly cropped */
+      margin: 5px;
+      border: 2px solid #ccc;
+      border-radius: 100%;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Image Gallery</h1>
+  <div class="gallery">
+    <!-- Each thumbnail links to the full-size image -->
+    <a href="anj.jpeg" target="_blank">
+      <img src="anj.jpeg" alt="anj" class="thumbnail">
+    </a>
+    <a href="dep.jpeg" target="_blank">
+      <img src="dep.jpeg" alt="dep" class="thumbnail">
+    </a>
+    <a href="seh.jpeg" target="_blank">
+      <img src="seh.jpeg" alt="seh" class="thumbnail">
+    </a>
+    <a href="meh.jpeg" target="_blank">
+      <img src="meh.jpeg" alt="meh" class="thumbnail">
+    </a>
+    <a href="sup.jpeg" target="_blank">
+      <img src="sup.jpeg" alt="sup" class="thumbnail">
+    </a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div > p {
+  color: red;
+}
+
+section > p {
+  color: green;
+}
+</style>
+</head>
+
+<body>
+
+<div>
+  <p>Direct child of div (RED)</p>
+
+  <section>
+    <p>Direct child of section (GREEN)</p>
+
+    <article>
+      <p>Not direct child (no color)</p>
+    </article>
+  </section>
+</div>
+
+</body>
+</html>

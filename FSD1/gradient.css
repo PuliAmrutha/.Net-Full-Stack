@@ -1,0 +1,12 @@
+h1{
+    text-align: center;
+    color: blue;
+}
+div{
+    height: 200px;
+    width: 200px;
+    background-color: blueviolet;
+    border: 1px solid red;
+    background-image: linear-gradient(rgba(152, 55, 55, 0.749) ,rgba(0, 0, 255, 0.598)),url(https://ghantee.com/wp-content/uploads/2024/12/shiva-nandi-A3-poster-final-1.jpg);
+    background-size: cover;
+}
