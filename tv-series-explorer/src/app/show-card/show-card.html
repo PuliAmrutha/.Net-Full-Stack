@@ -1,0 +1,18 @@
+<div class="card h-100 shadow-sm">
+  <img [src]="show.image?.medium" class="card-img-top" [alt]="show.name" />
+
+  <div class="card-body">
+    <h5 class="card-title">{{ show.name }}</h5>
+
+    <p>Language: {{ show.language }}</p>
+
+    <p>Genres: {{ show.genres.join(', ') }}</p>
+
+    <p>Rating: {{ show.rating }}</p>
+
+    <p>Status: {{ show.status }}</p>
+
+    <p>Runtime: {{ show.runtime ?? 'Not Available' }}</p>
+    <button class="btn btn-primary" [routerLink]="['/shows', show.id]">View Details</button>
+  </div>
+</div>

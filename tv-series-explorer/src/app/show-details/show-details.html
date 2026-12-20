@@ -1,0 +1,94 @@
+
+@if (show) {
+
+  <div class="container mt-4">
+
+    <div class="row">
+
+      <!-- Show Image -->
+      <div class="col-md-4">
+
+        @if (show.image) {
+          <img
+            [src]="show.image.original || show.image.medium"
+            [alt]="show.name"
+            class="img-fluid rounded shadow"
+          />
+        }
+
+      </div>
+
+      <!-- Show Information -->
+      <div class="col-md-8">
+
+        <h2>{{ show.name }}</h2>
+
+        <p>
+          <strong>Description:</strong>
+          {{ show.summary  }}
+        </p>
+
+        <p>
+          <strong>Language:</strong>
+          {{ show.language }}
+        </p>
+
+        <p>
+          <strong>Genres:</strong>
+          {{ show.genres }}
+        </p>
+
+        <p>
+          <strong>Rating:</strong>
+          {{ show.rating?.average }}
+        </p>
+
+        <p>
+          <strong>Runtime:</strong>
+          {{ show.runtime  }}
+        </p>
+
+        <p>
+          <strong>Premiered:</strong>
+          {{ show.premiered | date:'dd MMM yyyy' }}
+        </p>
+
+        <p>
+          <strong>Status:</strong>
+          {{ show.status  }}
+        </p>
+
+        <p>
+          <strong>Official Website:</strong>
+
+          @if (show.officialSite) {
+            <a
+              [href]="show.officialSite"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit Website
+            </a>
+          } @else {
+            Not Available
+          }
+
+        </p>
+
+        <!-- View Episodes Button -->
+        <button
+          class="btn btn-primary mt-3"
+          [routerLink]="['/shows', show.id, 'episodes']"
+        >
+          View Episodes
+        </button>
+
+      </div>
+    </div>
+  </div>
+
+} @else {
+  <div class="container text-center mt-5">
+    <p>Loading show details...</p>
+  </div>
+}
