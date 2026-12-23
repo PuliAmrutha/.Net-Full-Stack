@@ -1,0 +1,14 @@
+D:\BankingManagement\bin\Debug\net10.0\BankingManagement.exe
+D:\BankingManagement\bin\Debug\net10.0\BankingManagement.deps.json
+D:\BankingManagement\bin\Debug\net10.0\BankingManagement.runtimeconfig.json
+D:\BankingManagement\bin\Debug\net10.0\BankingManagement.dll
+D:\BankingManagement\bin\Debug\net10.0\BankingManagement.pdb
+D:\BankingManagement\obj\Debug\net10.0\BankingManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\BankingManagement\obj\Debug\net10.0\BankingManagement.AssemblyInfoInputs.cache
+D:\BankingManagement\obj\Debug\net10.0\BankingManagement.AssemblyInfo.cs
+D:\BankingManagement\obj\Debug\net10.0\BankingManagement.csproj.CoreCompileInputs.cache
+D:\BankingManagement\obj\Debug\net10.0\BankingManagement.dll
+D:\BankingManagement\obj\Debug\net10.0\refint\BankingManagement.dll
+D:\BankingManagement\obj\Debug\net10.0\BankingManagement.pdb
+D:\BankingManagement\obj\Debug\net10.0\BankingManagement.genruntimeconfig.cache
+D:\BankingManagement\obj\Debug\net10.0\ref\BankingManagement.dll
