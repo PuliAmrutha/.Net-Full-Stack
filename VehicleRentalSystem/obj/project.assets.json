@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\VehicleRentalSystem\\VehicleRentalSystem.csproj",
+      "projectUniqueName": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\VehicleRentalSystem.csproj",
       "projectName": "VehicleRentalSystem",
-      "projectPath": "D:\\VehicleRentalSystem\\VehicleRentalSystem.csproj",
+      "projectPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\VehicleRentalSystem.csproj",
       "packagesPath": "C:\\Users\\pulia\\.nuget\\packages\\",
-      "outputPath": "D:\\VehicleRentalSystem\\obj\\",
+      "outputPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\pulia\\AppData\\Roaming\\NuGet\\NuGet.Config"
