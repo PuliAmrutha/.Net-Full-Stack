@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\BankingManagement\\BankingManagement.csproj": {}
+    "D:\\.Net-Full-Stack\\BankingManagement\\BankingManagement.csproj": {}
   },
   "projects": {
-    "D:\\BankingManagement\\BankingManagement.csproj": {
+    "D:\\.Net-Full-Stack\\BankingManagement\\BankingManagement.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\BankingManagement\\BankingManagement.csproj",
+        "projectUniqueName": "D:\\.Net-Full-Stack\\BankingManagement\\BankingManagement.csproj",
         "projectName": "BankingManagement",
-        "projectPath": "D:\\BankingManagement\\BankingManagement.csproj",
+        "projectPath": "D:\\.Net-Full-Stack\\BankingManagement\\BankingManagement.csproj",
         "packagesPath": "C:\\Users\\pulia\\.nuget\\packages\\",
-        "outputPath": "D:\\BankingManagement\\obj\\",
+        "outputPath": "D:\\.Net-Full-Stack\\BankingManagement\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\pulia\\AppData\\Roaming\\NuGet\\NuGet.Config"
