@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\10_Explicit_Type_Casting\\10_Explicit_Type_Casting.csproj": {}
+    "D:\\.Net-Full-Stack\\VehicleRentalSystem\\10_Explicit_Type_Casting\\10_Explicit_Type_Casting.csproj": {}
   },
   "projects": {
-    "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\10_Explicit_Type_Casting\\10_Explicit_Type_Casting.csproj": {
+    "D:\\.Net-Full-Stack\\VehicleRentalSystem\\10_Explicit_Type_Casting\\10_Explicit_Type_Casting.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\10_Explicit_Type_Casting\\10_Explicit_Type_Casting.csproj",
+        "projectUniqueName": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\10_Explicit_Type_Casting\\10_Explicit_Type_Casting.csproj",
         "projectName": "10_Explicit_Type_Casting",
-        "projectPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\10_Explicit_Type_Casting\\10_Explicit_Type_Casting.csproj",
+        "projectPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\10_Explicit_Type_Casting\\10_Explicit_Type_Casting.csproj",
         "packagesPath": "C:\\Users\\pulia\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\10_Explicit_Type_Casting\\obj\\",
+        "outputPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\10_Explicit_Type_Casting\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\pulia\\AppData\\Roaming\\NuGet\\NuGet.Config"

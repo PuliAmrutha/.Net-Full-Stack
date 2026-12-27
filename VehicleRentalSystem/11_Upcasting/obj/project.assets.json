@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\11_Upcasting\\11_Upcasting.csproj",
+      "projectUniqueName": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\11_Upcasting\\11_Upcasting.csproj",
       "projectName": "11_Upcasting",
-      "projectPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\11_Upcasting\\11_Upcasting.csproj",
+      "projectPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\11_Upcasting\\11_Upcasting.csproj",
       "packagesPath": "C:\\Users\\pulia\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\11_Upcasting\\obj\\",
+      "outputPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\11_Upcasting\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\pulia\\AppData\\Roaming\\NuGet\\NuGet.Config"

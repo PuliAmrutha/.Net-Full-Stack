@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\03_In_Parameters\\03_In_Parameters.csproj",
+      "projectUniqueName": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\03_In_Parameters\\03_In_Parameters.csproj",
       "projectName": "03_In_Parameters",
-      "projectPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\03_In_Parameters\\03_In_Parameters.csproj",
+      "projectPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\03_In_Parameters\\03_In_Parameters.csproj",
       "packagesPath": "C:\\Users\\pulia\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\03_In_Parameters\\obj\\",
+      "outputPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\03_In_Parameters\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\pulia\\AppData\\Roaming\\NuGet\\NuGet.Config"

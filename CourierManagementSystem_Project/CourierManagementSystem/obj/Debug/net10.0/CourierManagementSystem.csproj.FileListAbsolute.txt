@@ -1,0 +1,14 @@
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.exe
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.deps.json
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.runtimeconfig.json
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.dll
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.pdb
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfoInputs.cache
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfo.cs
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.dll
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\obj\Debug\net10.0\refint\CourierManagementSystem.dll
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.pdb
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.genruntimeconfig.cache
+C:\Users\pulia\Downloads\CourierManagementSystem_Project\CourierManagementSystem\obj\Debug\net10.0\ref\CourierManagementSystem.dll

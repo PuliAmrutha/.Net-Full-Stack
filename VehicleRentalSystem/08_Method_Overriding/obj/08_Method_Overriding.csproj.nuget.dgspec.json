@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\08_Method_Overriding\\08_Method_Overriding.csproj": {}
+    "D:\\.Net-Full-Stack\\VehicleRentalSystem\\08_Method_Overriding\\08_Method_Overriding.csproj": {}
   },
   "projects": {
-    "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\08_Method_Overriding\\08_Method_Overriding.csproj": {
+    "D:\\.Net-Full-Stack\\VehicleRentalSystem\\08_Method_Overriding\\08_Method_Overriding.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\08_Method_Overriding\\08_Method_Overriding.csproj",
+        "projectUniqueName": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\08_Method_Overriding\\08_Method_Overriding.csproj",
         "projectName": "08_Method_Overriding",
-        "projectPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\08_Method_Overriding\\08_Method_Overriding.csproj",
+        "projectPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\08_Method_Overriding\\08_Method_Overriding.csproj",
         "packagesPath": "C:\\Users\\pulia\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\08_Method_Overriding\\obj\\",
+        "outputPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\08_Method_Overriding\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\pulia\\AppData\\Roaming\\NuGet\\NuGet.Config"

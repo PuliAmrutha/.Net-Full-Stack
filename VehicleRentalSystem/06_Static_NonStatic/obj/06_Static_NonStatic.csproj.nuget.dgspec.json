@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\06_Static_NonStatic\\06_Static_NonStatic.csproj": {}
+    "D:\\.Net-Full-Stack\\VehicleRentalSystem\\06_Static_NonStatic\\06_Static_NonStatic.csproj": {}
   },
   "projects": {
-    "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\06_Static_NonStatic\\06_Static_NonStatic.csproj": {
+    "D:\\.Net-Full-Stack\\VehicleRentalSystem\\06_Static_NonStatic\\06_Static_NonStatic.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\06_Static_NonStatic\\06_Static_NonStatic.csproj",
+        "projectUniqueName": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\06_Static_NonStatic\\06_Static_NonStatic.csproj",
         "projectName": "06_Static_NonStatic",
-        "projectPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\06_Static_NonStatic\\06_Static_NonStatic.csproj",
+        "projectPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\06_Static_NonStatic\\06_Static_NonStatic.csproj",
         "packagesPath": "C:\\Users\\pulia\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\06_Static_NonStatic\\obj\\",
+        "outputPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\06_Static_NonStatic\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\pulia\\AppData\\Roaming\\NuGet\\NuGet.Config"

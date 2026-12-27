@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\02_Out_Parameters\\02_Out_Parameters.csproj": {}
+    "D:\\.Net-Full-Stack\\VehicleRentalSystem\\02_Out_Parameters\\02_Out_Parameters.csproj": {}
   },
   "projects": {
-    "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\02_Out_Parameters\\02_Out_Parameters.csproj": {
+    "D:\\.Net-Full-Stack\\VehicleRentalSystem\\02_Out_Parameters\\02_Out_Parameters.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\02_Out_Parameters\\02_Out_Parameters.csproj",
+        "projectUniqueName": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\02_Out_Parameters\\02_Out_Parameters.csproj",
         "projectName": "02_Out_Parameters",
-        "projectPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\02_Out_Parameters\\02_Out_Parameters.csproj",
+        "projectPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\02_Out_Parameters\\02_Out_Parameters.csproj",
         "packagesPath": "C:\\Users\\pulia\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\02_Out_Parameters\\obj\\",
+        "outputPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\02_Out_Parameters\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\pulia\\AppData\\Roaming\\NuGet\\NuGet.Config"

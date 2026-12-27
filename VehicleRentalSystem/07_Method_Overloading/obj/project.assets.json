@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\07_Method_Overloading\\07_Method_Overloading.csproj",
+      "projectUniqueName": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\07_Method_Overloading\\07_Method_Overloading.csproj",
       "projectName": "07_Method_Overloading",
-      "projectPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\07_Method_Overloading\\07_Method_Overloading.csproj",
+      "projectPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\07_Method_Overloading\\07_Method_Overloading.csproj",
       "packagesPath": "C:\\Users\\pulia\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\pulia\\Downloads\\VehicleRentalSystem\\VehicleRental_SeparateFiles\\07_Method_Overloading\\obj\\",
+      "outputPath": "D:\\.Net-Full-Stack\\VehicleRentalSystem\\07_Method_Overloading\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\pulia\\AppData\\Roaming\\NuGet\\NuGet.Config"
